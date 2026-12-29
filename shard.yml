@@ -1,0 +1,10 @@
+name: ara6059
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Trees & Green Guide — guide to urban tree species (ARA 6059, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6059:
+    main: src/main.cr
